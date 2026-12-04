@@ -1,2 +1,1 @@
-const title = "ระบบร้านค้าออนไลน์ Pro";
-ห
+const version = "2.0";
